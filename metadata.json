@@ -1,0 +1,8 @@
+{
+  "name": "GREENHUNTER",
+  "description": "GREENHUNTER — Built for the wild. Premium European hunting and outdoor clothing designed for quality, durability, comfort, and performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
