@@ -30,6 +30,10 @@ export default defineConfig(() => {
           if (fs.existsSync(distAiStudio)) {
             fs.rmSync(distAiStudio, {recursive: true, force: true});
           }
+          const cnameSrc = path.resolve(import.meta.dirname, 'CNAME');
+          if (fs.existsSync(cnameSrc) && fs.existsSync(distDir)) {
+            fs.copyFileSync(cnameSrc, path.resolve(distDir, 'CNAME'));
+          }
         },
       },
     ],

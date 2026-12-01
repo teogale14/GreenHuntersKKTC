@@ -23,18 +23,18 @@ export const PRODUCT_TRANSLATIONS_TR: Record<string, ProductTranslationTr> = {
     care: '30°C hassas programda yıkayın. Ütülemeyin ve kurutma makinesine atmayın.',
   },
   'fish-oin-waterproof-storm-jacket-charcoal': {
-    name: 'Fish Oin Su Geçirmez Fırtına Yağmurluk',
-    origin: 'Isıl Bantlı Fırtına Kabuğu',
-    colorway: 'Antrasit Füme',
+    name: 'Fish Oin Su Geçirmez Yağmurluk Takımı — Siyah',
+    origin: '2 Parça Ceket & Pantolon Takımı',
+    colorway: 'Antrasit Siyah',
     fabricSummary:
-      'Göğüs ve sırt reflektör şeritli, çift fermuarlı cepli ve elastik manşetli katlanabilir su geçirmez kapüşonlu yağmurluk.',
+      'Takım olarak birlikte satılır: kapüşonlu Fish Oin su geçirmez ceket ve uyumlu siyah yağmurluk pantolonu.',
     description:
-      'Yağışlı kıyı yürüyüşleri, göl geçişleri ve sağanak yağmurlar için tasarlanmıştır. Hafif dikiş bantlı su geçirmez naylon kumaş, ayarlanabilir kapüşon ve ikonik sırt damla logosuyla tam koruma sağlar.',
+      'Ceket ve pantolon birlikte tam takım olarak satılır (tüm takım €40). Reflektör şeritli kapüşonlu Fish Oin yağmurluk ceketini, paça fermuarlı ve lastik belli uyumlu antrasit siyah su geçirmez dış pantolonla birleştirir.',
     specs: {
-      weight: '165 gsm Dikiş Bantlı Ripstop',
-      weatherProtection: '%100 Su ve Rüzgar Geçirmez Kabuk',
+      weight: '325 gsm Tam Ceket & Pantolon Takımı',
+      weatherProtection: '%100 Su ve Rüzgar Geçirmez Tam Kabuk',
       mill: 'Saha İklim Bölümü',
-      fit: 'Katlanabilir Dış Kabuk Kesimi',
+      fit: '2 Parça Takım (Ceket + Yağmurluk Pantolonu)',
     },
     care: 'Nemli bezle silin veya yumuşatıcısız 30°C soğuk yıkama yapın. Asarak kurutun.',
   },
@@ -53,38 +53,6 @@ export const PRODUCT_TRANSLATIONS_TR: Record<string, ProductTranslationTr> = {
       fit: 'Aktif Sürek Avı Kesimi',
     },
     care: '30°C soğuk programda ayrı yıkayın. Isı kaynaklarından uzakta asarak kurutun.',
-  },
-  'packable-waterproof-shell-trousers-olive': {
-    name: 'Su Geçirmez Saha Yağmurluk Pantolonu — Haki',
-    origin: 'Su Geçirmez Fırtına Naylonu',
-    colorway: 'Taktik Haki',
-    fabricSummary:
-      'Esnek lastikli bel ve paçalarda dikey fırtına fermuarı bulunan katlanabilir su geçirmez dış pantolon.',
-    description:
-      'Dağ havası bozduğunda arazi pantolonu ve bot üzerine hızla giyilmek üzere tasarlanmıştır. Elastik bel bandı ve botları çıkarmadan giymeyi kolaylaştıran yan paça fermuarlarına sahiptir.',
-    specs: {
-      weight: '160 gsm Su Geçirmez Kabuk Naylon',
-      weatherProtection: 'Bantlı Su İtici Yağmur Bariyeri',
-      mill: 'Saha İklim Bölümü',
-      fit: 'Bot Üstü Rahat Kabuk Kesimi',
-    },
-    care: '30°C soğuk suda durulayın. Doğrudan ısıdan uzakta asarak kurutun.',
-  },
-  'packable-waterproof-shell-trousers-charcoal': {
-    name: 'Su Geçirmez Saha Yağmurluk Pantolonu — Antrasit',
-    origin: 'Su Geçirmez Fırtına Naylonu',
-    colorway: 'Antrasit Füme',
-    fabricSummary:
-      'Lastikli bel bandı ve alt paça fermuar açıklıklarına sahip mat antrasit su geçirmez yağmurluk pantolonu.',
-    description:
-      'Antrasit fırtına ceketinin tamamlayıcı alt parçasıdır. Sırt çantası cebine sığacak kadar kompakt katlanır; dikey paça fermuarları sayesinde botları çözmeden rahatça giyilir.',
-    specs: {
-      weight: '160 gsm Su Geçirmez Kabuk Naylon',
-      weatherProtection: 'Bantlı Su İtici Yağmur Bariyeri',
-      mill: 'Saha İklim Bölümü',
-      fit: 'Bot Üstü Rahat Kabuk Kesimi',
-    },
-    care: '30°C soğuk suda durulayın. Doğrudan ısıdan uzakta asarak kurutun.',
   },
   'beretta-trident-olive-field-tee': {
     name: 'Beretta Trident Saha Tişörtü — Haki',
@@ -791,20 +759,20 @@ export const PRODUCT_TRANSLATIONS_TR: Record<string, ProductTranslationTr> = {
     care: '30°C soğuk yıkama yapın. Gerektiğinde su itici sprey uygulayın.',
   },
   'fish-oin-waterproof-storm-rain-jacket': {
-    name: 'Fish Oin Su Geçirmez Fırtına Yağmurluk — Haki',
-    origin: 'Yağış & Fırtına Serisi',
-    colorway: 'Tundra Haki',
+    name: 'Fish Oin Su Geçirmez Yağmurluk Takımı — Yeşil',
+    origin: '2 Parça Ceket & Pantolon Takımı',
+    colorway: 'Haki Yeşil',
     fabricSummary:
-      'Su geçirmez ön fermuarlar, siperlikli kapüşon ve takviyeli omuz robasıyla tam dikiş bantlı fırtına kabuğu.',
+      'Takım olarak birlikte satılır: kapüşonlu haki yeşil Fish Oin ceket ve uyumlu yeşil yağmurluk pantolonu.',
     description:
-      'Sulak alan beklemeleri ve yağmurlu dağ sırtlarında bitmeyen yağışlar için sağlam mat dış yüzeyi nefes alan laminasyonla birleştirir.',
+      'Ceket ve pantolon birlikte tam takım olarak satılır (tüm takım €40). Reflektör şeritli kapüşonlu haki yeşil Fish Oin yağmurluk ceketini, paça fermuarlı ve lastik belli uyumlu haki yeşil su geçirmez dış pantolonla birleştirir.',
     specs: {
-      weight: '195 gsm 3L Su Geçirmez Hardshell',
-      weatherProtection: '20.000 mm / 15.000 g/m² Fırtına Standardı',
-      mill: 'Yağış Kabuk Laboratuvarı',
-      fit: 'Yapılandırılmış Fırtına Kesimi',
+      weight: '325 gsm Tam Ceket & Pantolon Takımı',
+      weatherProtection: '%100 Su ve Rüzgar Geçirmez Tam Kabuk',
+      mill: 'Saha İklim Bölümü',
+      fit: '2 Parça Takım (Ceket + Yağmurluk Pantolonu)',
     },
-    care: '30°C teknik temizleyici ile yıkayın. Asarak kurutun.',
+    care: 'Nemli bezle silin veya yumuşatıcısız 30°C soğuk yıkama yapın. Asarak kurutun.',
   },
   'archer-articulated-cargo-hunting-trousers': {
     name: 'Archer Camp Eklemli Kargo Avcı Pantolonu',
