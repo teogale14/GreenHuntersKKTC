@@ -15,8 +15,8 @@ export const STORE_LINKS = {
 } as const;
 
 export const STORE_IMAGES = {
-  exterior: '/src/assets/images/store_exterior_cyprus_v2_1795529905913.webp',
-  interiorRacks: '/src/assets/images/store_apparel_gallery_original_lit.webp',
+  exterior: './src/assets/images/store_exterior_cyprus_v2_1795529905913.webp',
+  interiorRacks: './src/assets/images/store_apparel_gallery_original_lit.webp',
 } as const;
 
 const CATEGORY_LABELS_TR: Record<ApparelCategory, string> = {
